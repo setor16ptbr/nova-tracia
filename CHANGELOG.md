@@ -52,6 +52,13 @@ Principais correções:
   balada fica guardada para a versão mod.
 - Falas inventadas pelo patch inglês retiradas: "Bispo das Chamas" (Saias), a piada da moradora do cajado, o
   "certificado de maestria" (agora o Certificado de cavaleiro, como no inventário), entre outras.
+- **Notas do tradutor da beta**: o código-fonte da beta tem 70 notas do tradutor ao lado do texto (acréscimos,
+  omissões, dúvidas e piadas). Todas foram conferidas contra o japonês, e a maioria já estava resolvida ou fiel.
+  Corrigidas:
+  - o General Largo "corre perigo", em vez de "não irá resistir";
+  - no cap. 17A, o soldado que ironiza o Comandante Reinhardt não inventa mais que a Princesa estava fora de perigo;
+  - no cap. 16A, o veterano não chama o exército de "Libertadores da Trácia" e dá uma medalha (勲章), não um
+    certificado.
 
 ### Consistência
 - **Conde Dórias** (no original ドリアス伯爵), não Duque.
