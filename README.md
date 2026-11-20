@@ -23,4 +23,5 @@ Gera `out/fe5_ptbr_fork.sfc` e `out/fe5_ptbr_fork.bps` (para aplicar sobre a ROM
 - [x] Nomes dos manuais 164-167 (Milagre, Anular, Sol, Luna) e tabela de ordenação de itens restaurada
 - [x] Sprites que somem na preparação (e provavelmente a troca impossível)
 - [x] Caixas de descrição no depósito e na troca
-- [ ] Cajado Silêncio; rótulo "Inventory" na tela de troca
+- [x] Cajado Silêncio (gráfico do cajado na animação completa)
+- [x] Rótulo "Inventário" na tela de troca
