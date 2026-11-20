@@ -20,5 +20,5 @@ Gera `out/fe5_ptbr_fork.sfc` e `out/fe5_ptbr_fork.bps` (para aplicar sobre a ROM
 ## Progresso
 - [x] Intro, páginas 1-2, em português
 - [ ] Restante da intro (cenas seguintes), "13 years later...", "press start"
-- [ ] Nome do "Manual de Sol" e tabela de ordenação de itens sobrescrita
+- [x] Nomes dos manuais 164-167 (Milagre, Anular, Sol, Luna) e tabela de ordenação de itens restaurada
 - [ ] Sprites que somem na preparação, caixas de descrição, cajado Silêncio
