@@ -3,6 +3,37 @@
 Fork da tradução PT-BR **beta 5.1** de Fire Emblem: Thracia 776 (SnesTiny). As mudanças abaixo são em relação a essa
 beta.
 
+## v1.1
+
+### Tradução: revisão de coerência da história
+Duas rodadas novas sobre o roteiro inteiro: uma leitura em ordem, como jogador, conferindo continuidade e consistência,
+e uma passada só contra o japonês, procurando diferenças de sentido. 540 mensagens revisadas no total (eram 471).
+Principais correções:
+- **Olwen × Kempf**: a discussão estava invertida e com fatos inventados. Agora é Olwen quem chama Kempf de
+  covarde por ter fugido em Dundrum, como no original.
+- **Raydrik e a filha do Finn** (cap. 4): Raydrik mandava "os gladiadores cuidarem dela". No original ele diz que
+  quer ver o que ela vai fazer.
+- **Encontro com Seliph**: acontece em Úlster, não em Connacht.
+- **Julius e Hilda**: Julius deixou Hilda no comando de Miletos; não a fez rainha.
+- **Diarmuid** já entra no exército com a aprovação de Seliph.
+- **Ponte Trácia**: fica rio abaixo, não "ao norte, perto de Connacht".
+- **Veld** (cap. 25): a ameaça final volta a ser a do original.
+- **Cena Safy e Lifis** (cap. 2x) e **Eyvel ao acordar da pedra**: reescritas pelo japonês. A segunda tinha uma fala
+  que nenhuma revisão mostrava.
+- **Romeu** é filho da aldeã, não neto. **Linoan** é filha do duque, não "duquesa". **Miranda** é princesa de Úlster.
+- Falas inventadas pelo patch inglês retiradas: "Bispo das Chamas" (Saias), a piada da moradora do cajado, o
+  "certificado de maestria" (agora o Certificado de cavaleiro, como no inventário), entre outras.
+
+### Consistência
+- **Conde Dórias** (no original ドリアス伯爵), não Duque.
+- Grafias únicas: Eisenhau, Welkenrose, Novell, Monte Violeta, Trácia Setentrional.
+- **Augusto** trata todos por "tu" sem misturar com "você". **Eyvel** chama Leif de "Príncipe", como o resto do
+  elenco (リーフ様).
+- Mantido "anel" nas falas dos aldeões que dão os anéis, para bater com o nome do item no inventário.
+
+### Identidade
+- Tela-título: "NOVA TRÁCIA v1.1".
+
 ## v1.0
 
 ### Correções de bugs
