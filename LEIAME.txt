@@ -9,7 +9,7 @@ COMO APLICAR
 1. Use a ROM japonesa original, sem header:
    Fire Emblem - Thracia 776 (Japan), 4 MB, CRC32 FC519952.
 2. Aplique o patch nova_tracia_v1.0.bps com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
-3. O resultado tem 6 MB e CRC32 5BA86D3E. Testado no Snes9x (inclusive no OpenEmu).
+3. O resultado tem 6 MB e CRC32 978B5571. Testado no Snes9x (inclusive no OpenEmu).
    O Mesen 2 não mapeia ROMs ExLoROM de 6 MB e não serve para este patch.
 
 SAVES

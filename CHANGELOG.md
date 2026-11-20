@@ -20,6 +20,9 @@ beta.
 - **Manuais de habilidade 164-167** (Milagre, Anular, Sol, Luna) sem nome e tabela de ordenação de itens corrompida
   pelos nomes longos.
 
+### Identidade
+- **Nome e versão na tela-título**: "NOVA TRÁCIA v1.0", no estilo do rodapé, entre o letreiro e o "aperte start".
+
 ### Tradução
 - **Introdução inteira em português**, inclusive "13 anos depois..." e "aperte start".
 - **Revisão do roteiro contra o japonês original**, em três rodadas, com apoio do roteiro literal de FireLizard e do
