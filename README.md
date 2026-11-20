@@ -12,7 +12,7 @@ Requisitos: ROM japonesa original com CRC32 `FC519952` (4 MB, sem header) em `ro
 Gera `out/fe5_ptbr_fork.sfc` e `out/fe5_ptbr_fork.bps` (para aplicar sobre a ROM japonesa).
 
 ## Estrutura
-- `text/`: textos editáveis (ex.: `intro_p1.txt`, páginas 1-2 da introdução).
+- `text/`: textos editáveis (`intro_p1.txt`, `intro_p2.txt`, `13anos.txt`).
 - `font/intro_font.txt`: fonte da introdução em texto (um glifo por bloco, editável à mão).
 - `tools/`: compressão FE5 (`fe5lz.py`), BPS, disassembler 65816, renderização de tiles e scripts Lua para o Mesen.
 - `docs/NOTAS.md`: engenharia reversa e endereços.
