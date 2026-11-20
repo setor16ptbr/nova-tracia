@@ -21,6 +21,9 @@ Principais correções:
 - **Cena Safy e Lifis** (cap. 2x) e **Eyvel ao acordar da pedra**: reescritas pelo japonês. A segunda tinha uma fala
   que nenhuma revisão mostrava.
 - **Romeu** é filho da aldeã, não neto. **Linoan** é filha do duque, não "duquesa". **Miranda** é princesa de Úlster.
+- **Moradora da água benta**: a balada de 14 caixas sobre a tragédia de Yied era do patch inglês. No japonês ela só
+  pergunta se Leonster perdeu, se alegra com a resposta dos libertadores e dá a água benta, e agora é assim. A
+  balada fica guardada para a versão mod.
 - Falas inventadas pelo patch inglês retiradas: "Bispo das Chamas" (Saias), a piada da moradora do cajado, o
   "certificado de maestria" (agora o Certificado de cavaleiro, como no inventário), entre outras.
 
