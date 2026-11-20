@@ -3,7 +3,33 @@
 Fork da tradução PT-BR **beta 5.1** de Fire Emblem: Thracia 776 (SnesTiny). As mudanças abaixo são em relação a essa
 beta.
 
+## Estado atual e problemas conhecidos
+
+A Nova Trácia ainda não foi jogada do começo ao fim nesta versão. O texto foi revisado várias vezes contra o japonês,
+mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um print com o capítulo e a situação.
+
+- **Texto**
+  - Pode haver erros de português, frases pouco naturais ou linhas que passam da caixa. Os capítulos de rota
+    alternativa (os "x") e os epílogos foram os menos jogados.
+  - Floreios do patch inglês que não mudam a história foram mantidos de propósito, como algumas piadas de aldeões.
+  - "Capitã Misha" (no japonês, General) foi mantido.
+  - Um ancião fala do que o povo sofreu "nesses últimos treze anos"; não achamos esse número no original para
+    conferir.
+- **Gráficos e interface**: a interface conhecida está toda em português. Pode ainda sobrar alguma palavra em inglês
+  num gráfico que não encontramos.
+- **Bugs da beta**: a troca de itens que às vezes ficava impossível na preparação não se repetiu nos testes, mas a
+  correção é presumida.
+- **Compatibilidade**
+  - Testado só em emulador: Snes9x atual e OpenEmu. Não foi testado em console real nem em flashcart.
+  - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
+  - Saves da v1.0 continuam valendo nas versões seguintes, porque só mudam texto e gráficos.
+
 ## v1.1
+
+### Correções de bugs
+- **Faixa "TURNO INIMIGO"**: aparecia uma "vírgula" depois do "O". Cada fase tem seu próprio mapa de tiles para o
+  brilho da faixa, ajustado às palavras em inglês; agora as três usam o mesmo. A mesma causa deslocava o brilho do
+  "TURNO ALIADO", que deixava um traço entre as palavras.
 
 ### Tradução: revisão de coerência da história
 Duas rodadas novas sobre o roteiro inteiro: uma leitura em ordem, como jogador, conferindo continuidade e consistência,
