@@ -1,0 +1,52 @@
+Fire Emblem: Thracia 776 — Nova Trácia+ (tradução PT-BR com qualidade de vida) v0.1
+==================================================================================
+
+Nova Trácia+ é a Nova Trácia (tradução PT-BR revisada) com recursos de qualidade de vida que os jogos
+mais novos da série têm. Nada aqui muda a dificuldade, e tudo é opcional: sem tocar nos recursos novos,
+o jogo se comporta como a Nova Trácia.
+
+Esta é uma versão de teste. Os recursos foram conferidos em emulador, situação por situação, mas ninguém
+jogou a campanha inteira com eles. Guarde uma cópia do seu save antes de usar.
+
+COMO APLICAR
+1. Use a ROM japonesa original, sem header:
+   Fire Emblem - Thracia 776 (Japan), 4 MB, CRC32 FC519952.
+2. Aplique o patch nova_tracia_mais_v0.1.bps com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
+3. O resultado tem 6 MB e CRC32 00000000. Testado no Snes9x.
+   O Mesen 2 não mapeia ROMs ExLoROM de 6 MB e não serve para este patch.
+
+SAVES
+Os saves da Nova Trácia e da beta 5.1 continuam compatíveis nos dois sentidos.
+
+O QUE HÁ DE NOVO
+- Modo automático. No menu do mapa (A numa casa vazia), "Automático" abre cinco modos. O jogo joga só o
+  turno atual com as unidades que ainda não agiram; no turno seguinte o controle volta a ser seu.
+  Segure B para interromper: quem ainda não agiu fica livre.
+    Força total  Ataca o melhor alvo ao alcance e avança até os inimigos, sem olhar risco. Usa as
+                 melhores armas, itens e cajados.
+    Avançar      Só ataca e anda por casas que até 2 inimigos alcançam, e só com armas comuns.
+    Defensivo    Só usa casas que nenhum inimigo alcança; sai de onde está se for ameaçada.
+    Proteger     O Leif fica parado; os outros vão para junto dele e só atacam inimigos a até 4 casas dele.
+    Escapar      Ninguém ataca; todos andam até o ponto de fuga mais próximo. Quem já está em cima dele
+                 fica livre para você dar o comando "Escapar".
+  Em todos os modos menos o Escapar, quem tem cajado de Cura ou Reparo cura aliados com metade da vida ou
+  menos, e quem não tem arma vai para junto do Leif.
+- Fim de turno automático. Em Opções, "Fim automático" (desligado por padrão): quando nenhuma unidade sua
+  pode mais agir, a fase passa sozinha.
+- Zona de perigo com cajados. O botão L no mapa já mostrava o alcance somado das armas inimigas (laranja).
+  Agora mostra também, em azul, as casas que só um cajado de Sono, Silêncio ou Fúria alcança.
+
+LIMITES CONHECIDOS
+- O modo Escapar só anda se houver caminho livre até a saída. Não abre portas nem executa a fuga.
+- No Avançar, quem só carrega armas raras não ataca. Itens (chaves, poções) só são usados na Força total.
+- A IA leva alguns segundos por unidade.
+- Unidades suas em Fúria durante um turno automático não foram testadas.
+- O botão "Padrão" da tela de Opções não restaura a linha "Fim automático".
+
+CRÉDITOS
+- Tradução original PT-BR (beta 5.1): SnesTiny — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
+- Lil' Manster, o patch em inglês em que a beta se baseia (Miacis, Zane Avernathy, Ultimage e equipe), de
+  onde vêm a zona de perigo do botão L e outros recursos que a tradução brasileira herdou.
+- Nomes de rotinas e variáveis: VoltEdge e a desmontagem FireEmblem5, de Zane Avernathy.
+- Roteiro literal do japonês: FireLizard (GameFAQs).
+- Nova Trácia e Nova Trácia+: revisão, correções, gráficos e os recursos acima.
