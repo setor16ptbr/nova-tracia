@@ -31,6 +31,8 @@ O QUE HÁ DE NOVO
                  fica livre para você dar o comando "Escapar".
   Em todos os modos menos o Escapar, quem tem cajado de Cura ou Reparo cura aliados com metade da vida ou
   menos, e quem não tem arma vai para junto do Leif.
+- Aviso de fuga. Se o Leif escolher "Escapar" com aliados ainda no mapa, o jogo pergunta antes: "Esperar aliados"
+  (o cursor começa aqui, e o B faz o mesmo) ou "Deixar aliados". Quem fica para trás é capturado, como sempre foi.
 - Fim de turno automático. Em Opções, "Fim automático" (desligado por padrão): quando nenhuma unidade sua
   pode mais agir, a fase passa sozinha.
 - Zona de perigo com cajados. O botão L no mapa já mostrava o alcance somado das armas inimigas (laranja).
