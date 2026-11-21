@@ -28,7 +28,7 @@ O QUE HÁ DE NOVO
     Defensivo    Só usa casas que nenhum inimigo alcança; sai de onde está se for ameaçada.
     Proteger     O Leif fica parado; os outros vão para junto dele e só atacam inimigos a até 4 casas dele.
     Escapar      Ninguém ataca; todos andam até o ponto de fuga mais próximo. Quem já está em cima dele
-                 fica livre para você dar o comando "Escapar".
+                 fica livre para você dar o comando "Escapar". Só aparece em capítulos de fuga.
   Em todos os modos menos o Escapar, quem tem cajado de Cura ou Reparo cura aliados com metade da vida ou
   menos, e quem não tem arma vai para junto do Leif.
 - Aviso de fuga. Se o Leif escolher "Escapar" com aliados ainda no mapa, o jogo pergunta antes: "Esperar aliados"
