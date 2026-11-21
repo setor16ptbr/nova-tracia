@@ -3,6 +3,11 @@
 Versão com qualidade de vida da Nova Trácia. Cada versão do mod acompanha a Nova Trácia do mesmo build; as
 mudanças de tradução estão no CHANGELOG da Nova Trácia.
 
+## Em andamento (depois da v0.1)
+- **Sprites de mapa por personagem** (piloto): o Osian tem sprite próprio, com cabelo de outra cor, parado e
+  andando. A cor ainda é provisória.
+- O modo "Escapar" do Automático só aparece em capítulos de fuga.
+
 ## v0.1 (versão de teste, sobre a Nova Trácia v1.1)
 
 ### Recursos novos
