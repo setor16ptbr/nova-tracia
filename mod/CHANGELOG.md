@@ -10,6 +10,7 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
 - Automático: em todos os modos menos o Escapar, quem está com metade da vida ou menos usa Vulnerário; no Avançar e
   no Defensivo, se a casa está ameaçada, antes recua para a menos ameaçada. Chaves, Água benta e Antídoto continuam
   só na Força total.
+- Automático: as unidades não capturam mais inimigos (a IA do jogo às vezes capturava em vez de derrotar).
 - Balada de Yied de volta (cap. 19, casa que dá a Água benta): depois da fala fiel ao japonês, a moradora oferece
   uma canção e canta a balada do massacre de Aed, com a música própria que o patch inglês usava. Texto revisto
   em 10 estrofes rimadas. A Nova Trácia continua sem ela.
