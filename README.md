@@ -1,5 +1,7 @@
 # Fire Emblem: Thracia 776 — Nova Trácia (PT-BR)
 
+![Nova Trácia e Nova Trácia+](docs/banner.jpg)
+
 Por **Epion** e **Setor16**.
 
 **Nova Trácia** continua a tradução PT-BR **beta 5.1** da SnesTiny (Jadan, Chatterine Snuggles, Tsumi, Johannmikes,
