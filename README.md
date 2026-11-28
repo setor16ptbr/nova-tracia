@@ -22,9 +22,9 @@ inglês.
 Os saves da beta 5.1 funcionam nas duas versões, e um mesmo save abre na Nova Trácia e na Nova Trácia+.
 
 ## Sobre a tradução original
-Este projeto não é oficial. Tentamos contato com a equipe da beta 5.1, que não responde desde agosto de 2026, e
-decidimos publicar para que as correções cheguem a quem joga. Todo o crédito da tradução original é da SnesTiny. Se a
-equipe original quiser que algo mude ou saia do ar, basta abrir uma issue.
+Este projeto não é oficial. A Nova Trácia foi feita em cima da tradução da SnesTiny, e todo o crédito da tradução
+original é deles. Entramos em contato com a equipe e estamos aguardando retorno. Se a equipe quiser que algo mude ou
+saia do ar, basta abrir uma issue.
 
 ## Créditos
 - Tradução original PT-BR (beta 5.1): SnesTiny — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
