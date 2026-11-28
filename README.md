@@ -23,10 +23,17 @@ inglês.
 
 Os saves da beta 5.1 funcionam nas duas versões, e um mesmo save abre na Nova Trácia e na Nova Trácia+.
 
-## Sobre a tradução original
-Este projeto não é oficial. A Nova Trácia foi feita em cima da tradução da SnesTiny, e todo o crédito da tradução
-original é deles. Entramos em contato com a equipe e estamos aguardando retorno. Se a equipe quiser que algo mude ou
-saia do ar, basta abrir uma issue.
+## Por que um fork
+A Nova Trácia parte da tradução da SnesTiny, e todo o crédito da tradução original é deles. Pegamos o texto da beta
+5.1 e o conferimos, mensagem por mensagem, contra o roteiro original em japonês. A beta veio do patch em inglês, que
+em vários pontos acrescenta ou muda falas. Quando o japonês diz outra coisa, ficamos com o japonês.
+
+Por isso, muitas das nossas escolhas são diferentes das da equipe original. Elas não são correções de erros, e sim
+outro critério: o purismo, que é a nossa assinatura. Ficamos fiéis ao original e só adaptamos quando isso ajuda quem
+joga. Como é um caminho diferente do deles, ele fica num fork separado, e a tradução da SnesTiny continua sendo dela.
+
+Este projeto não é oficial. Entramos em contato com a equipe e estamos aguardando retorno. Se a equipe quiser que
+algo mude ou saia do ar, basta abrir uma issue.
 
 ## Créditos
 - Tradução original PT-BR (beta 5.1): SnesTiny — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
