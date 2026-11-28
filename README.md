@@ -1,34 +1,56 @@
 # Fire Emblem: Thracia 776 — Nova Trácia (PT-BR)
 
-**Nova Trácia** é um fork da tradução PT-BR **beta 5.1** da SnesTiny (Jadan, Chatterine Snuggles, Tsumi, Johannmikes,
-Miacis), que por sua vez se apoia no patch em inglês. Corrige os bugs da beta, revisa o roteiro contra o japonês e
-traduz os gráficos que estavam em inglês. Versão atual: ver `VERSION`; mudanças em `CHANGELOG.md`.
+Por **Epion** e **Setor16**.
 
-Planos: depois da tradução "vanilla" (fiel ao jogo original), uma versão mod com melhorias, em separado.
+**Nova Trácia** continua a tradução PT-BR **beta 5.1** da SnesTiny (Jadan, Chatterine Snuggles, Tsumi, Johannmikes,
+Miacis). Corrige os bugs da beta, revisa o roteiro inteiro contra o japonês e traduz os gráficos que ainda estavam em
+inglês.
+
+| Versão | O que é |
+|---|---|
+| **Nova Trácia** | Tradução fiel ao japonês, sem mudanças no jogo. Versão em `VERSION`, mudanças em [`CHANGELOG.md`](CHANGELOG.md). |
+| **Nova Trácia+** | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, cajados na zona de perigo, aviso de fuga), sem mudar a dificuldade. Tudo vem desligado. Versão em `VERSION_MOD`, mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
+
+## Como jogar
+1. Baixe o patch `.bps` da versão que quiser em **Releases**.
+2. Arranje a ROM japonesa original, sem header: *Fire Emblem - Thracia 776 (Japan)*, 4 MB, CRC32 `FC519952`.
+   Este repositório não distribui ROMs.
+3. Aplique o patch com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
+4. Jogue no Snes9x ou no OpenEmu. A ROM final tem 6 MB (ExLoROM). O Mesen 2 não abre essa ROM, e emuladores antigos
+   podem não abrir.
+
+Os saves da beta 5.1 funcionam nas duas versões, e um mesmo save abre na Nova Trácia e na Nova Trácia+.
+
+## Sobre a tradução original
+Este projeto não é oficial. Tentamos contato com a equipe da beta 5.1, que não responde desde agosto de 2026, e
+decidimos publicar para que as correções cheguem a quem joga. Todo o crédito da tradução original é da SnesTiny. Se a
+equipe original quiser que algo mude ou saia do ar, basta abrir uma issue.
+
+## Créditos
+- Tradução original PT-BR (beta 5.1): SnesTiny — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
+- Lil' Manster, o patch em inglês em que a beta se baseia (Miacis, Zane Avernathy, Ultimage e equipe).
+- Project Exile (Cirosan), usado como referência.
+- Nomes de rotinas e variáveis: VoltEdge e a desmontagem FireEmblem5, de Zane Avernathy.
+- Roteiro literal do japonês: FireLizard (GameFAQs).
+- Nova Trácia e Nova Trácia+: Epion e Setor16.
 
 ## Build
-Requisitos: ROM japonesa original com CRC32 `FC519952` (4 MB, sem header) em `rom/base.sfc`, o patch original em `rom/fe5 PT-BR beta 5.1.bps` e Python 3 com Pillow e NumPy (`.venv`).
+Requisitos: macOS ou Linux com zsh, Python 3 com Pillow e NumPy em `.venv`, a ROM japonesa em `rom/base.sfc` e o
+patch original da beta em `rom/fe5 PT-BR beta 5.1.bps`.
 
 ```
 ./build.sh
 ```
-Gera `out/fe5_ptbr_fork.sfc` e `out/fe5_ptbr_fork.bps` (para aplicar sobre a ROM japonesa), a ROM de teste
-`out/fe5_ptbr_fork_teste.sfc` (exército sem dano, só para beta test) e o pacote de lançamento em
-`release/nova_tracia_vX.Y/` (patch, LEIAME.txt e CHANGELOG.md) com o zip ao lado.
+
+O build gera:
+- `out/fe5_ptbr_fork.sfc` e `.bps`: a Nova Trácia;
+- `out/nova_tracia_mod.sfc` e `.bps`: a Nova Trácia+;
+- `out/fe5_ptbr_fork_teste.sfc`: uma ROM de teste em que o exército do jogador não leva dano;
+- `release/`: os pacotes de lançamento (patch, LEIAME e changelog).
 
 ## Estrutura
-- `text/`: textos editáveis (`intro_p1.txt`, `intro_p2.txt`, `13anos.txt`).
-- `font/intro_font.txt`: fonte da introdução em texto (um glifo por bloco, editável à mão).
-- `tools/`: compressão FE5 (`fe5lz.py`), BPS, disassembler 65816, renderização de tiles e scripts Lua para o Mesen.
-- `docs/NOTAS.md`: engenharia reversa e endereços.
-
-## Progresso
-- [x] Intro, páginas 1-2, em português
-- [x] Restante da intro (cenas seguintes), "13 years later...", "press start"
-- [x] Nomes dos manuais 164-167 (Milagre, Anular, Sol, Luna) e tabela de ordenação de itens restaurada
-- [x] Sprites que somem na preparação (e provavelmente a troca impossível)
-- [x] Caixas de descrição no depósito e na troca
-- [x] Cajado Silêncio (gráfico do cajado na animação completa)
-- [x] Rótulo "Inventário" na tela de troca
-- [x] Gráficos em inglês: PV, ESQ, VA, ATQ/CRI, plaquinhas da ficha, nomes de status
-- [x] v1.0 (ver `CHANGELOG.md`)
+- `review/`: revisões do roteiro em JSON (rodadas 2 a 6), aplicadas por `tools/apply_review.py`.
+- `text/`, `font/`: textos e fonte da introdução.
+- `mod/`: código 65816 do mod (`mod/asm/`), LEIAME e changelog.
+- `tools/`: compressão FE5, BPS, montador e disassembler 65816, gráficos e testes no Snes9x (stable-retro).
+- `docs/NOTAS.md` e `docs/MOD.md`: engenharia reversa, endereços e decisões.
