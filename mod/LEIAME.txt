@@ -39,6 +39,9 @@ O QUE HÁ DE NOVO
   pode mais agir, a fase passa sozinha.
 - Zona de perigo com cajados. O botão L no mapa já mostrava o alcance somado das armas inimigas (laranja).
   Agora mostra também, em azul, as casas que só um cajado de Sono, Silêncio ou Fúria alcança.
+- Balada de Yied. No capítulo 19, a moradora que dá a Água benta canta a balada do massacre de Aed
+  (a queda de Quan, rei de Leonster), que o patch em inglês tinha criado e a Nova Trácia tirou por não
+  existir no japonês. Ela vem depois da fala original, como um extra.
 
 LIMITES CONHECIDOS
 - O modo Escapar só anda se houver caminho livre até a saída. Não abre portas nem executa a fuga.
