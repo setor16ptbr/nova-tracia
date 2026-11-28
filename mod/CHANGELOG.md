@@ -6,6 +6,10 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
 ## Em andamento (depois da v0.1)
 - O modo "Escapar" do Automático só aparece em capítulos de fuga.
 - Tela de Opções: o Y (desfazer as mudanças) agora também restaura a linha "Fim automático" e mostra o valor certo.
+- Automático, Avançar: quem só tem armas raras ataca com a mais barata, em vez de ficar sem atacar.
+- Automático: em todos os modos menos o Escapar, quem está com metade da vida ou menos usa Vulnerário; no Avançar e
+  no Defensivo, se a casa está ameaçada, antes recua para a menos ameaçada. Chaves, Água benta e Antídoto continuam
+  só na Força total.
 
 ## v0.1 (versão de teste, sobre a Nova Trácia v1.1)
 
