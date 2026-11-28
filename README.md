@@ -32,9 +32,6 @@ Por isso, muitas das nossas escolhas são diferentes das da equipe original. Ela
 outro critério: o purismo, que é a nossa assinatura. Ficamos fiéis ao original e só adaptamos quando isso ajuda quem
 joga. Como é um caminho diferente do deles, ele fica num fork separado, e a tradução da Famitino continua sendo dela.
 
-Este projeto não é oficial. Entramos em contato com a equipe e estamos aguardando retorno. Se a equipe quiser que
-algo mude ou saia do ar, basta abrir uma issue.
-
 ## Uso de inteligência artificial
 A Nova Trácia foi feita com ajuda de IA, sob direção e revisão humana:
 
