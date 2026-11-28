@@ -43,7 +43,6 @@ LIMITES CONHECIDOS
 - No Avançar, quem só carrega armas raras não ataca. Itens (chaves, poções) só são usados na Força total.
 - A IA leva alguns segundos por unidade.
 - Unidades suas em Fúria durante um turno automático não foram testadas.
-- O botão "Padrão" da tela de Opções não restaura a linha "Fim automático".
 
 USO DE INTELIGÊNCIA ARTIFICIAL
 Esta versão foi feita com ajuda de IA, sob direção e revisão humana:

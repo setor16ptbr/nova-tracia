@@ -5,6 +5,7 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
 
 ## Em andamento (depois da v0.1)
 - O modo "Escapar" do Automático só aparece em capítulos de fuga.
+- Tela de Opções: o Y (desfazer as mudanças) agora também restaura a linha "Fim automático" e mostra o valor certo.
 
 ## v0.1 (versão de teste, sobre a Nova Trácia v1.1)
 
