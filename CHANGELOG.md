@@ -1,6 +1,6 @@
 # Nova Trácia — histórico de versões
 
-Fork da tradução PT-BR **beta 5.1** de Fire Emblem: Thracia 776 (SnesTiny). As mudanças abaixo são em relação a essa
+Fork da tradução PT-BR **beta 5.1** de Fire Emblem: Thracia 776 (Famitino). As mudanças abaixo são em relação a essa
 beta.
 
 ## Estado atual e problemas conhecidos

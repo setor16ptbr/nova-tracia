@@ -46,7 +46,7 @@ LIMITES CONHECIDOS
 - O botão "Padrão" da tela de Opções não restaura a linha "Fim automático".
 
 CRÉDITOS
-- Tradução original PT-BR (beta 5.1): SnesTiny — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
+- Tradução original PT-BR (beta 5.1): Famitino — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
 - Lil' Manster, o patch em inglês em que a beta se baseia (Miacis, Zane Avernathy, Ultimage e equipe), de
   onde vêm a zona de perigo do botão L e outros recursos que a tradução brasileira herdou.
 - Nomes de rotinas e variáveis: VoltEdge e a desmontagem FireEmblem5, de Zane Avernathy.

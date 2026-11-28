@@ -4,7 +4,7 @@
 
 Por **Epion** e **Setor16**.
 
-**Nova Trácia** continua a tradução PT-BR **beta 5.1** da SnesTiny (Jadan, Chatterine Snuggles, Tsumi, Johannmikes,
+**Nova Trácia** continua a tradução PT-BR **beta 5.1** da Famitino (Jadan, Chatterine Snuggles, Tsumi, Johannmikes,
 Miacis). Corrige os bugs da beta, revisa o roteiro inteiro contra o japonês e traduz os gráficos que ainda estavam em
 inglês.
 
@@ -24,19 +24,19 @@ inglês.
 Os saves da beta 5.1 funcionam nas duas versões, e um mesmo save abre na Nova Trácia e na Nova Trácia+.
 
 ## Por que um fork
-A Nova Trácia parte da tradução da SnesTiny, e todo o crédito da tradução original é deles. Pegamos o texto da beta
+A Nova Trácia parte da tradução da Famitino, e todo o crédito da tradução original é deles. Pegamos o texto da beta
 5.1 e o conferimos, mensagem por mensagem, contra o roteiro original em japonês. A beta veio do patch em inglês, que
 em vários pontos acrescenta ou muda falas. Quando o japonês diz outra coisa, ficamos com o japonês.
 
 Por isso, muitas das nossas escolhas são diferentes das da equipe original. Elas não são correções de erros, e sim
 outro critério: o purismo, que é a nossa assinatura. Ficamos fiéis ao original e só adaptamos quando isso ajuda quem
-joga. Como é um caminho diferente do deles, ele fica num fork separado, e a tradução da SnesTiny continua sendo dela.
+joga. Como é um caminho diferente do deles, ele fica num fork separado, e a tradução da Famitino continua sendo dela.
 
 Este projeto não é oficial. Entramos em contato com a equipe e estamos aguardando retorno. Se a equipe quiser que
 algo mude ou saia do ar, basta abrir uma issue.
 
 ## Créditos
-- Tradução original PT-BR (beta 5.1): SnesTiny — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
+- Tradução original PT-BR (beta 5.1): Famitino — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
 - Lil' Manster, o patch em inglês em que a beta se baseia (Miacis, Zane Avernathy, Ultimage e equipe).
 - Project Exile (Cirosan), usado como referência.
 - Nomes de rotinas e variáveis: VoltEdge e a desmontagem FireEmblem5, de Zane Avernathy.

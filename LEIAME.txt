@@ -1,7 +1,7 @@
 Fire Emblem: Thracia 776 — Nova Trácia (tradução PT-BR) v1.1
 =============================================================
 
-Nova Trácia é um fork da tradução PT-BR beta 5.1 da SnesTiny. Corrige os bugs conhecidos da beta,
+Nova Trácia é um fork da tradução PT-BR beta 5.1 da Famitino. Corrige os bugs conhecidos da beta,
 revisa o roteiro inteiro contra o japonês original e traduz os gráficos que estavam em inglês.
 Veja CHANGELOG.md para a lista completa.
 
@@ -16,7 +16,7 @@ SAVES
 Os saves da beta 5.1 e das versões anteriores da Nova Trácia continuam compatíveis.
 
 CRÉDITOS
-- Tradução original PT-BR (beta 5.1): SnesTiny — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
+- Tradução original PT-BR (beta 5.1): Famitino — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
 - Lil' Manster, o patch em inglês em que a beta se baseia (Miacis, Zane Avernathy, Ultimage e equipe).
 - Project Exile (Cirosan), usado como referência.
 - Roteiro literal do japonês: FireLizard (GameFAQs).
