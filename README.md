@@ -35,6 +35,21 @@ joga. Como é um caminho diferente do deles, ele fica num fork separado, e a tra
 Este projeto não é oficial. Entramos em contato com a equipe e estamos aguardando retorno. Se a equipe quiser que
 algo mude ou saia do ar, basta abrir uma issue.
 
+## Uso de inteligência artificial
+A Nova Trácia foi feita com ajuda de IA, sob direção e revisão humana:
+
+- **Claude (Anthropic), modelos Opus e Sonnet:**
+  - revisão do roteiro contra o japonês, em lotes, com o texto japonês da ROM, o roteiro de FireLizard e o Project
+    Exile lado a lado, e cada correção anotada com o original;
+  - engenharia reversa e correção dos bugs da beta;
+  - os gráficos traduzidos, montados a partir das letras originais;
+  - o código do mod, as ferramentas deste repositório e os testes automatizados no Snes9x.
+- **Revisão humana (Epion):** direção do projeto, o critério de tradução, as decisões de nomes, títulos e tratamento,
+  e os testes jogando no emulador.
+
+A revisão **não é total**: o jogo ainda não foi zerado com a Nova Trácia. Achou um erro?
+[Abra uma issue](../../issues) dizendo onde foi e, se puder, com um print.
+
 ## Créditos
 - Tradução original PT-BR (beta 5.1): Famitino — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
 - Lil' Manster, o patch em inglês em que a beta se baseia (Miacis, Zane Avernathy, Ultimage e equipe).

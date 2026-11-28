@@ -15,6 +15,16 @@ COMO APLICAR
 SAVES
 Os saves da beta 5.1 e das versões anteriores da Nova Trácia continuam compatíveis.
 
+USO DE INTELIGÊNCIA ARTIFICIAL
+Esta versão foi feita com ajuda de IA, sob direção e revisão humana:
+- Claude (Anthropic), modelos Opus e Sonnet: revisão do roteiro contra o japonês, em lotes, com o japonês da ROM,
+  o roteiro de FireLizard e o Project Exile lado a lado; engenharia reversa e correção dos bugs da beta; os gráficos
+  traduzidos; as ferramentas e os testes automatizados no Snes9x.
+- Revisão humana (Epion): direção do projeto, critério de tradução, decisões de nomes, títulos e tratamento, e os
+  testes jogando no emulador.
+A revisão não é total: o jogo ainda não foi zerado com esta versão. Achou um erro? Mande um print com o capítulo e a
+situação em https://github.com/setor16ptbr/nova-tracia/issues
+
 CRÉDITOS
 - Tradução original PT-BR (beta 5.1): Famitino — Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis.
 - Lil' Manster, o patch em inglês em que a beta se baseia (Miacis, Zane Avernathy, Ultimage e equipe).
