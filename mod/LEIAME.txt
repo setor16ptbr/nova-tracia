@@ -37,8 +37,7 @@ O QUE HÁ DE NOVO
   (o cursor começa aqui, e o B faz o mesmo) ou "Deixar aliados". Quem fica para trás é capturado, como sempre foi.
 - Fim de turno automático. Em Opções, "Fim automático" (desligado por padrão): quando nenhuma unidade sua
   pode mais agir, a fase passa sozinha.
-- Aviso de arma que pode quebrar. Em Opções, "Aviso de quebra" (desligado por padrão): na previsão de combate,
-  "Quebra!" aparece ao lado do nome da sua unidade quando a arma tem usos de menos para todos os golpes desta
+- Aviso de arma que pode quebrar. Na previsão de combate, "Quebra!" aparece ao lado do nome da sua unidade quando a arma tem usos de menos para todos os golpes desta
   luta (contando a dobra por velocidade e as armas que golpeiam duas vezes). É só um aviso: a arma pode
   sobreviver se errar, e golpes extras de habilidades sorteadas, como Adepto, não entram na conta.
 - Zona de perigo com cajados. O botão L no mapa já mostrava o alcance somado das armas inimigas (laranja).

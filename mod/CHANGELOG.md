@@ -14,9 +14,9 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
 - Balada de Yied de volta (cap. 19, casa que dá a Água benta): depois da fala fiel ao japonês, a moradora oferece
   uma canção e canta a balada do massacre de Aed, com a música própria que o patch inglês usava. Texto revisto
   em 10 estrofes rimadas. A Nova Trácia continua sem ela.
-- Aviso de arma que pode quebrar: opção "Aviso de quebra" na tela de Opções (desligada por padrão). Com ela ligada,
-  a previsão de combate mostra "Quebra!" ao lado do nome da unidade quando os usos da arma não bastam para todos os
-  golpes da luta (dobra por velocidade e armas de golpe duplo contam; habilidades sorteadas, não).
+- Aviso de arma que pode quebrar: a previsão de combate mostra "Quebra!" ao lado do nome da unidade quando os usos
+  da arma não bastam para todos os golpes da luta (dobra por velocidade e armas de golpe duplo contam; habilidades
+  sorteadas, não). Sempre ligado: é só informação.
 
 ## v0.1 (versão de teste, sobre a Nova Trácia v1.1)
 
