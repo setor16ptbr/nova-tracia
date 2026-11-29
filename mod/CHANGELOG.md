@@ -19,6 +19,9 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
   sorteadas, não). Sempre ligado: é só informação.
 - Aviso de arma quebrada: depois da luta, "[nome da arma] quebrou!" no mapa quando uma arma sua quebra, na fase do
   jogador e na do inimigo (o jogo não avisava).
+- Tela de objetivo ("Estado" no menu do mapa) com as condições que o jogo esconde ou só conta nos diálogos, em 21
+  capítulos: como entrar em cada capítulo extra (2x, 4x, 8x, 11x, 12x, 14x, 21x, 24x), "Quem ficar para trás é
+  preso" nas fugas, Ced no cap. 23 e os seis altares do Final. Sempre ligado: é só informação.
 
 ## v0.1 (versão de teste, sobre a Nova Trácia v1.1)
 

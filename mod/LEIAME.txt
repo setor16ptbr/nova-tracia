@@ -47,6 +47,10 @@ O QUE HÁ DE NOVO
 - Balada de Yied. No capítulo 19, a moradora que dá a Água benta canta a balada do massacre de Aed
   (a queda de Quan, rei de Leonster), que o patch em inglês tinha criado e a Nova Trácia tirou por não
   existir no japonês. Ela vem depois da fala original, como um extra.
+- Condições extras no objetivo. Em "Estado" (menu do mapa), abaixo do objetivo, aparece o que o jogo não
+  mostra: o que é preciso para abrir o capítulo extra (ex.: "12x: termine até o turno 19."), que nas fugas
+  quem ficar para trás é preso, que o Ced não pode morrer no capítulo 23 e o que abre o salão do Final.
+  Contém spoilers leves das rotas.
 
 LIMITES CONHECIDOS
 - O modo Escapar só anda se houver caminho livre até a saída. Não abre portas nem executa a fuga.
