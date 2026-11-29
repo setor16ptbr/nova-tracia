@@ -57,7 +57,8 @@ O QUE HÁ DE NOVO
 
 LIMITES CONHECIDOS
 - O modo Escapar só anda se houver caminho livre até a saída. Não abre portas nem executa a fuga.
-- Chaves, Água benta e Antídoto só são usados na Força total.
+- No modo automático, só a Força total usa chaves, Gazua, Água benta e Antídoto; os outros modos só usam
+  Vulnerário. Fora do automático, você usa esses itens normalmente.
 - A IA leva alguns segundos por unidade.
 - Unidades suas em Fúria durante um turno automático não foram testadas.
 
