@@ -35,8 +35,8 @@ O QUE HÁ DE NOVO
   metade da vida ou menos, e quem não tem arma vai para junto do Leif. Nenhum modo captura inimigos.
 - Aviso de fuga. Se o Leif escolher "Escapar" com aliados ainda no mapa, o jogo pergunta antes: "Esperar aliados"
   (o cursor começa aqui, e o B faz o mesmo) ou "Deixar aliados". Quem fica para trás é capturado, como sempre foi.
-- Fim de turno automático. Em Opções, "Fim automático" (desligado por padrão): quando nenhuma unidade sua
-  pode mais agir, a fase passa sozinha.
+- Fim de turno automático. Em Opções, "Fim automático" (ligado por padrão): quando nenhuma unidade sua
+  pode mais agir, a fase passa sozinha. Quem preferir encerrar a fase pelo "Fim" pode desligar ali.
 - Aviso de arma que pode quebrar. Na previsão de combate, "Quebra!" aparece ao lado do nome da sua unidade quando a arma tem usos de menos para todos os golpes desta
   luta (contando a dobra por velocidade e as armas que golpeiam duas vezes). É só um aviso: a arma pode
   sobreviver se errar, e golpes extras de habilidades sorteadas, como Adepto, não entram na conta.
