@@ -1,4 +1,4 @@
-Fire Emblem: Thracia 776 — Nova Trácia+ (tradução PT-BR com qualidade de vida) v1.0
+Fire Emblem: Thracia 776 — Nova Trácia+ (tradução PT-BR com qualidade de vida) v1.1
 ==================================================================================
 
 Nova Trácia+ é a Nova Trácia (tradução PT-BR revisada) com recursos de qualidade de vida que os jogos
@@ -11,7 +11,7 @@ jogada com eles. Guarde uma cópia do seu save antes de usar.
 COMO APLICAR
 1. Use a ROM japonesa original, sem header:
    Fire Emblem - Thracia 776 (Japan), 4 MB, CRC32 FC519952.
-2. Aplique o patch nova_tracia_mais_v1.0.bps com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
+2. Aplique o patch nova_tracia_mais_v1.1.bps com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
 3. O resultado tem 6 MB e CRC32 00000000. Testado no Snes9x.
    O Mesen 2 não mapeia ROMs ExLoROM de 6 MB e não serve para este patch.
 
