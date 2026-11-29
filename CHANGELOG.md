@@ -24,6 +24,14 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 continuam valendo nas versões seguintes, porque só mudam texto e gráficos.
 
+## Em andamento (depois da v1.1)
+
+### Correções
+- **Objetivo do capítulo 20** (tela "Estado"): aparecia "Derrotar o chefe E defender 15 turnos / E derrotar
+  Bharat.", pedindo para derrotar o chefe duas vezes. A revisão da v1.0 tinha traduzido a linha 1 inteira do japonês
+  (敵将の撃破 かつ 15ターン防衛) sem tirar a linha 2, que veio do patch inglês. Agora fica só a linha 1, como no
+  japonês.
+
 ## v1.1
 
 ### Correções de bugs
