@@ -17,6 +17,8 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
 - Aviso de arma que pode quebrar: a previsão de combate mostra "Quebra!" ao lado do nome da unidade quando os usos
   da arma não bastam para todos os golpes da luta (dobra por velocidade e armas de golpe duplo contam; habilidades
   sorteadas, não). Sempre ligado: é só informação.
+- Aviso de arma quebrada: depois da luta, "[nome da arma] quebrou!" no mapa quando uma arma sua quebra, na fase do
+  jogador e na do inimigo (o jogo não avisava).
 
 ## v0.1 (versão de teste, sobre a Nova Trácia v1.1)
 

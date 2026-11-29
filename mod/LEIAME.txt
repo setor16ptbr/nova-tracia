@@ -40,6 +40,8 @@ O QUE HÁ DE NOVO
 - Aviso de arma que pode quebrar. Na previsão de combate, "Quebra!" aparece ao lado do nome da sua unidade quando a arma tem usos de menos para todos os golpes desta
   luta (contando a dobra por velocidade e as armas que golpeiam duas vezes). É só um aviso: a arma pode
   sobreviver se errar, e golpes extras de habilidades sorteadas, como Adepto, não entram na conta.
+- Aviso de arma quebrada. O jogo não dizia nada quando uma arma quebrava. Agora, depois da luta, aparece
+  "[nome da arma] quebrou!" no mapa, como os avisos de item recebido, na sua fase e na do inimigo.
 - Zona de perigo com cajados. O botão L no mapa já mostrava o alcance somado das armas inimigas (laranja).
   Agora mostra também, em azul, as casas que só um cajado de Sono, Silêncio ou Fúria alcança.
 - Balada de Yied. No capítulo 19, a moradora que dá a Água benta canta a balada do massacre de Aed
