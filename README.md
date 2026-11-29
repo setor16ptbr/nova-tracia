@@ -11,7 +11,7 @@ inglês.
 | Versão | O que é |
 |---|---|
 | **Nova Trácia** | Tradução fiel ao japonês, sem mudanças no jogo. Versão em `VERSION`, mudanças em [`CHANGELOG.md`](CHANGELOG.md). |
-| **Nova Trácia+** | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, cajados na zona de perigo, aviso de fuga), sem mudar a dificuldade. Tudo vem desligado. Versão em `VERSION_MOD`, mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
+| **Nova Trácia+** | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, avisos de arma quebrando e quebrada, condições escondidas na tela de objetivo, zona de perigo com cajados e ligada ao mover, aviso de fuga, balada de Yied), sem mudar a dificuldade. Os recursos já vêm ativos; só o fim de turno automático tem chave nas Opções. Versão em `VERSION_MOD`, mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
 
 ## Como jogar
 1. Baixe o patch `.bps` da versão que quiser em **Releases**.

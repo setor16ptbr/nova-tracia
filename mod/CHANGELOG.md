@@ -3,7 +3,7 @@
 Versão com qualidade de vida da Nova Trácia. Cada versão do mod acompanha a Nova Trácia do mesmo build; as
 mudanças de tradução estão no CHANGELOG da Nova Trácia.
 
-## Em andamento (depois da v0.1)
+## v1.0 (sobre a Nova Trácia v1.1, com o objetivo do cap. 20 corrigido)
 - O modo "Escapar" do Automático só aparece em capítulos de fuga.
 - Tela de Opções: o Y (desfazer as mudanças) agora também restaura a linha "Fim automático" e mostra o valor certo.
 - "Fim automático" agora vem ligado por padrão, em jogos novos e em saves antigos; quem quiser pode desligar nas
