@@ -25,6 +25,11 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
 - Tela de objetivo ("Estado" no menu do mapa) com as condições que o jogo esconde ou só conta nos diálogos, em 21
   capítulos: como entrar em cada capítulo extra (2x, 4x, 8x, 11x, 12x, 14x, 21x, 24x), "Quem ficar para trás é
   preso" nas fugas, Ced no cap. 23 e os seis altares do Final. Sempre ligado: é só informação.
+- Zona de perigo ligada enquanto você move: o L agora deixa a zona ligada até o fim do turno. Com ela aberta, o A
+  funciona como no mapa livre (seleciona a unidade ou abre o menu) e, depois de agir ou cancelar, a zona volta. Ao
+  mover uma unidade, as casas aonde ela pode ir mostram o risco: azul liso = livre; xadrez azul e laranja = alguma
+  arma inimiga alcança; azul com dois quartos vazios = só um cajado de Sono, Silêncio ou Fúria alcança. L ou B com
+  a zona aberta desligam.
 
 ## v0.1 (versão de teste, sobre a Nova Trácia v1.1)
 
