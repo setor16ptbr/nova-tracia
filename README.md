@@ -1,6 +1,6 @@
 # Fire Emblem: Thracia 776 — Nova Trácia (PT-BR)
 
-![Nova Trácia e Nova Trácia+](docs/banner.jpg)
+![Nova Trácia e Nova Trácia+](docs/capa.jpg)
 
 Por **Epion** e **Setor16**.
 
