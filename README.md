@@ -1,6 +1,6 @@
 # Fire Emblem: Thracia 776 — Nova Trácia (PT-BR)
 
-![Nova Trácia e Nova Trácia+](docs/capa.jpg)
+![Nova Trácia e Nova Trácia+](docs/banner.jpg)
 
 Por **Epion** e **Setor16**.
 
@@ -10,8 +10,8 @@ inglês.
 
 | Versão | O que é |
 |---|---|
-| **Nova Trácia** (v1.1.1) | Tradução fiel ao japonês, sem mudanças no jogo. Versão em `VERSION`, mudanças em [`CHANGELOG.md`](CHANGELOG.md). |
-| **Nova Trácia+** (v1.1) | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, avisos de arma quebrando e quebrada, condições escondidas na tela de objetivo, zona de perigo com cajados e ligada ao mover, aviso de fuga, balada de Yied), sem mudar a dificuldade. Os recursos já vêm ativos; só o fim de turno automático tem chave nas Opções. Versão em `VERSION_MOD`, mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
+| **Nova Trácia** (v1.1.1) | Tradução fiel ao japonês, sem mudanças no jogo. Mudanças em [`CHANGELOG.md`](CHANGELOG.md). |
+| **Nova Trácia+** (v1.1) | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, avisos de arma quebrando e quebrada, condições escondidas na tela de objetivo, zona de perigo com cajados e ligada ao mover, aviso de fuga, balada de Yied), sem mudar a dificuldade. Os recursos já vêm ativos; só o fim de turno automático tem chave nas Opções. Mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
 
 ## Como jogar
 1. Baixe o patch `.bps` da versão que quiser em **Releases**.
@@ -43,7 +43,7 @@ A Nova Trácia foi feita com ajuda de IA, sob direção e revisão humana:
     Exile lado a lado, e cada correção anotada com o original;
   - engenharia reversa e correção dos bugs da beta;
   - os gráficos traduzidos, montados a partir das letras originais;
-  - o código do mod, as ferramentas deste repositório e os testes automatizados no Snes9x.
+  - o código do mod, as ferramentas e os testes automatizados no Snes9x.
 - **Revisão humana (Epion):** direção do projeto, o critério de tradução, as decisões de nomes, títulos e tratamento,
   e os testes jogando no emulador.
 
@@ -57,24 +57,3 @@ A revisão **não é total**: o jogo ainda não foi zerado com a Nova Trácia. A
 - Nomes de rotinas e variáveis: VoltEdge e a desmontagem FireEmblem5, de Zane Avernathy.
 - Roteiro literal do japonês: FireLizard (GameFAQs).
 - Nova Trácia e Nova Trácia+: Epion e Setor16.
-
-## Build
-Requisitos: macOS ou Linux com zsh, Python 3 com Pillow e NumPy em `.venv`, a ROM japonesa em `rom/base.sfc` e o
-patch original da beta em `rom/fe5 PT-BR beta 5.1.bps`.
-
-```
-./build.sh
-```
-
-O build gera:
-- `out/fe5_ptbr_fork.sfc` e `.bps`: a Nova Trácia;
-- `out/nova_tracia_mod.sfc` e `.bps`: a Nova Trácia+;
-- `out/fe5_ptbr_fork_teste.sfc`: uma ROM de teste em que o exército do jogador não leva dano;
-- `release/`: os pacotes de lançamento (patch, LEIAME e changelog).
-
-## Estrutura
-- `review/`: revisões do roteiro em JSON (rodadas 2 a 6), aplicadas por `tools/apply_review.py`.
-- `text/`, `font/`: textos e fonte da introdução.
-- `mod/`: código 65816 do mod (`mod/asm/`), LEIAME e changelog.
-- `tools/`: compressão FE5, BPS, montador e disassembler 65816, gráficos e testes no Snes9x (stable-retro).
-- `docs/NOTAS.md` e `docs/MOD.md`: engenharia reversa, endereços e decisões.
