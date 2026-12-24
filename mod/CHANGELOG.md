@@ -3,6 +3,11 @@
 Versão com qualidade de vida da Nova Trácia. Cada versão do mod acompanha a Nova Trácia do mesmo build; as
 mudanças de tradução estão no CHANGELOG da Nova Trácia.
 
+## v1.1.3 (sobre a Nova Trácia v1.1.4)
+- As mudanças da Nova Trácia v1.1.4: o balão de status no mapa sem restos de letra depois de "SONO" e "FÚRIA" (que agora
+  diz "LOUCURA"), e os nomes de classes, comandos, terrenos e do cajado Vigia iguais aos de A Espada do Selo.
+  Os recursos do mod não mudaram.
+
 ## v1.1.2 (sobre a Nova Trácia v1.1.3)
 - Os nomes de itens padronizados da Nova Trácia v1.1.3. Atenção a dois que mudaram de dono: "Reparo" agora é o cajado que cura à distância, e o que conserta armas é o "Conserto"; "Relâmpago" agora é a
   magia de luz, e a de trovão à distância é a "Rajada". Os recursos do mod não mudaram.

@@ -60,7 +60,7 @@ LIMITES CONHECIDOS
 - No modo automático, só a Força total usa chaves, Gazua, Água benta e Antídoto; os outros modos só usam
   Remédio. Fora do automático, você usa esses itens normalmente.
 - A IA leva alguns segundos por unidade.
-- Unidades suas em Fúria durante um turno automático não foram testadas.
+- Unidades suas em Loucura durante um turno automático não foram testadas.
 
 USO DE INTELIGÊNCIA ARTIFICIAL
 Esta versão foi feita com ajuda de IA, sob direção e revisão humana:

@@ -24,6 +24,25 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 continuam valendo nas versões seguintes, porque só mudam texto e gráficos.
 
+## v1.1.4
+
+### Correções
+- **Balão de status no mapa**: na v1.1.3, "SONO" e "FÚRIA" apareciam com um resto de letra no fim ("SONOa."). Os dois
+  estão limpos. O balão da Fúria agora diz "LOUCURA", o mesmo nome da ficha da unidade.
+
+### Mudanças
+- **Nomes iguais aos de A Espada do Selo (Fire Emblem 6)**, também do Setor 16:
+  - Classes: Mestre Espada → Mestre Esp. (de Espadachim); Bispo → Sacerdote; Acólito → Clérigo, com os femininos;
+    Bispo Lopt. → Sacerdote Lopt.; Acólito Lopt. → Clérigo Lopt.
+  - Comandos: Soltar (unidade carregada) → Largar; Pegar → Receber; Dar → Entregar; Depósito → Cofre;
+    Segredo → Secreta (a loja secreta). "Soltar" continua no menu de itens, para jogar um item fora.
+  - Terrenos: Estrada → Trilha; Floresta → Bosque; Matagal → Mata; Montanha → Monte; Cume → Pico; Penhasco → Abismo;
+    Ponte lev. → Ponte; Ermo → Plano; Vila → Aldeia; Depósito → Cofre.
+  - Cajado: Observação → Vigia.
+  - Sala de som: "Bispos de Loptous" → "Sacerdotes de Loptous".
+- **47 falas e textos de epílogo** acompanham os nomes novos: "vila" virou "aldeia", e "Bispo" virou "Sacerdote" onde o
+  japonês diz 司祭 (Saias, Oltoph, Reinkoch). Veld e Moore continuam Bispo, porque o japonês usa outro título (司教).
+
 ## v1.1.3
 
 ### Mudanças
