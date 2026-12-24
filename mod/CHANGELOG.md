@@ -3,6 +3,11 @@
 Versão com qualidade de vida da Nova Trácia. Cada versão do mod acompanha a Nova Trácia do mesmo build; as
 mudanças de tradução estão no CHANGELOG da Nova Trácia.
 
+## v1.1.2 (sobre a Nova Trácia v1.1.3)
+- Os nomes de itens padronizados da Nova Trácia v1.1.3. Atenção a dois que mudaram de dono: "Reparo" agora é o cajado que cura à distância, e o que conserta armas é o "Conserto"; "Relâmpago" agora é a
+  magia de luz, e a de trovão à distância é a "Rajada". Os recursos do mod não mudaram.
+- LEIAME: no modo automático, os cajados que curam são Cura e Regeneração (o texto dizia "Reparo").
+
 ## v1.1.1 (sobre a Nova Trácia v1.1.2)
 - As correções de texto da Nova Trácia v1.1.2: narração do cap. 9 que saía da tela, fala do Galzus solto (caps. 5 e 6)
   e cinco falas que perdiam a primeira linha (caps. 11, 14, 16A, 17B e 19). Os recursos do mod não mudaram.
@@ -19,7 +24,7 @@ mudanças de tradução estão no CHANGELOG da Nova Trácia.
   Opções. É a única chave do mod: os outros recursos ficam sempre ativos. Quem tinha ligado na v0.1 encontra a
   opção desligada e precisa ligar de novo (o bit gravado no save passou a ter o sentido contrário).
 - Automático, Avançar: quem só tem armas raras ataca com a mais barata, em vez de ficar sem atacar.
-- Automático: em todos os modos menos o Escapar, quem está com metade da vida ou menos usa Vulnerário; no Avançar e
+- Automático: em todos os modos menos o Escapar, quem está com metade da vida ou menos usa Remédio; no Avançar e
   no Defensivo, se a casa está ameaçada, antes recua para a menos ameaçada. Chaves, Água benta e Antídoto continuam
   só na Força total.
 - Automático: as unidades não capturam mais inimigos (a IA do jogo às vezes capturava em vez de derrotar).

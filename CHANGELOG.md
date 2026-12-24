@@ -24,6 +24,29 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 continuam valendo nas versões seguintes, porque só mudam texto e gráficos.
 
+## v1.1.3
+
+### Mudanças
+- **Nomes de itens padronizados.** Quando o item existe no Fire Emblem Heroes em português, vale o nome de lá; os outros
+  seguem o mesmo padrão nas traduções de Fire Emblem do Setor 16. Mudaram 37 nomes:
+  - Espadas: Espada esguia → Espada fina; Espada larga → Espad. de ferro; Espada matadora → Espada letal;
+    Esp. venenosa → Espada veneno; Esp. de luz → Esp. luminosa; Espada heróica → Espada altiva;
+    Corta-aço → Aniquiladura.
+  - Lanças: Lança esguia → Lança fina; Lança venenosa → Lança veneno; Lança heróica → Lança altiva;
+    Azagaia → Dardo; Mata-cavalos → Findaginete; Lança matadora → Lança letal.
+  - Machados: Mac. venenoso → Machado veneno; Mac. matador → Machado letal; Machado heróico → Machado altivo;
+    Mac. diabólico → Mac. do mal.
+  - Arcos e balistas: Arco venenoso → Arco veneno; Arco matador → Arco letal; Arco heróico → Arco altivo;
+    Bal. matadora → Balista letal.
+  - Magias: Incêndio → Elfire; Luz → Relâmpago; Relâmpago → Rajada.
+  - Cajados: Remendo → Regeneração; Recuperar → Recuperação; Cura distante → Reparo; Reparo → Conserto;
+    Fortificar → Fortaleza; Resgatar → Resgate; Adormecer → Sono; Tocha mágica → Tocha; Enlouquecer → Fúria;
+    Abrir → Destranca.
+  - Itens: Anel encorpador → Anel do corpo; Solução → Remédio; Cartão VIP → Cart. membro.
+- **Atenção a dois nomes que mudaram de dono.** "Reparo" agora é o cajado que cura à distância; o que conserta armas
+  é o "Conserto". "Relâmpago" agora é a magia de luz; a de trovão à distância é a "Rajada".
+- As falas dos caps. 12x, 13, 16B e 24 que citam esses itens usam os nomes novos.
+
 ## v1.1.2
 
 ### Correções

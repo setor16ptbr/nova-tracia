@@ -30,8 +30,8 @@ O QUE HÁ DE NOVO
     Proteger     O Leif fica parado; os outros vão para junto dele e só atacam inimigos a até 4 casas dele.
     Escapar      Ninguém ataca; todos andam até o ponto de fuga mais próximo. Quem já está em cima dele
                  fica livre para você dar o comando "Escapar". Só aparece em capítulos de fuga.
-  Em todos os modos menos o Escapar, quem está com metade da vida ou menos usa Vulnerário (no Avançar e no
-  Defensivo, antes sai da casa se ela for ameaçada), quem tem cajado de Cura ou Reparo cura aliados com
+  Em todos os modos menos o Escapar, quem está com metade da vida ou menos usa Remédio (no Avançar e no
+  Defensivo, antes sai da casa se ela for ameaçada), quem tem cajado de Cura ou Regeneração cura aliados com
   metade da vida ou menos, e quem não tem arma vai para junto do Leif. Nenhum modo captura inimigos.
 - Aviso de fuga. Se o Leif escolher "Escapar" com aliados ainda no mapa, o jogo pergunta antes: "Esperar aliados"
   (o cursor começa aqui, e o B faz o mesmo) ou "Deixar aliados". Quem fica para trás é capturado, como sempre foi.
@@ -58,7 +58,7 @@ O QUE HÁ DE NOVO
 LIMITES CONHECIDOS
 - O modo Escapar só anda se houver caminho livre até a saída. Não abre portas nem executa a fuga.
 - No modo automático, só a Força total usa chaves, Gazua, Água benta e Antídoto; os outros modos só usam
-  Vulnerário. Fora do automático, você usa esses itens normalmente.
+  Remédio. Fora do automático, você usa esses itens normalmente.
 - A IA leva alguns segundos por unidade.
 - Unidades suas em Fúria durante um turno automático não foram testadas.
 
