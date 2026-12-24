@@ -17,12 +17,27 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
     conferir.
 - **Gráficos e interface**: a interface conhecida está toda em português. Pode ainda sobrar alguma palavra em inglês
   num gráfico que não encontramos.
+- **Qualidade de vida**: a campanha inteira ainda não foi jogada com esses recursos. Os limites conhecidos estão no
+  `LEIAME.txt`.
 - **Bugs da beta**: a troca de itens que às vezes ficava impossível na preparação não se repetiu nos testes, mas a
   correção é presumida.
 - **Compatibilidade**
   - Testado só em emulador: Snes9x atual e OpenEmu. Não foi testado em console real nem em flashcart.
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
-  - Saves da v1.0 continuam valendo nas versões seguintes, porque só mudam texto e gráficos.
+  - Saves da v1.0 e da antiga Nova Trácia+ continuam valendo nas versões seguintes.
+
+## v1.2
+
+### Uma versão só
+- **A Nova Trácia+ agora é a Nova Trácia.** Até a v1.1.4 havia duas versões, a tradução pura e a tradução com qualidade
+  de vida. A partir daqui há uma só, com tudo o que a Nova Trácia+ tinha, e só ela recebe atualizações.
+- **Para quem vinha da Nova Trácia**, entram o modo automático, o fim de turno automático (dá para desligar nas
+  Opções), os avisos de arma quebrando e quebrada, as condições escondidas na tela de objetivo, a zona de perigo com
+  cajados e ligada ao mover, o aviso de fuga e a balada de Yied no capítulo 19. A dificuldade não muda.
+- **Para quem vinha da Nova Trácia+ v1.1.3**, só muda o nome na tela-título.
+- **Saves**: os das duas versões continuam valendo. Aplique o patch novo na ROM japonesa original e siga de onde parou.
+- O histórico da Nova Trácia+ até a v1.1.3 está em
+  [`docs/historico-nova-tracia-mais.md`](https://github.com/setor16ptbr/nova-tracia/blob/main/docs/historico-nova-tracia-mais.md).
 
 ## v1.1.4
 

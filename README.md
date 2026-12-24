@@ -1,6 +1,6 @@
 # Fire Emblem: Thracia 776 — Nova Trácia (PT-BR)
 
-![Nova Trácia e Nova Trácia+](docs/banner.jpg)
+![Nova Trácia](docs/banner.jpg)
 
 Por **Epion** e **Setor16**.
 
@@ -8,23 +8,27 @@ Por **Epion** e **Setor16**.
 Miacis). Corrige os bugs da beta, revisa o roteiro inteiro contra o japonês e traduz os gráficos que ainda estavam em
 inglês.
 
-| Versão | O que é |
-|---|---|
-| **Nova Trácia** (v1.1.4) | Tradução fiel ao japonês, sem mudanças no jogo. Mudanças em [`CHANGELOG.md`](CHANGELOG.md). |
-| **Nova Trácia+** (v1.1.3) | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, avisos de arma quebrando e quebrada, condições escondidas na tela de objetivo, zona de perigo com cajados e ligada ao mover, aviso de fuga, balada de Yied), sem mudar a dificuldade. Os recursos já vêm ativos; só o fim de turno automático tem chave nas Opções. Mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
+Traz também recursos de qualidade de vida dos jogos mais novos da série, sem mudar a dificuldade: modo automático, fim
+de turno automático, avisos de arma quebrando e quebrada, condições escondidas na tela de objetivo, zona de perigo com
+cajados e ligada ao mover, aviso de fuga e a balada de Yied. Eles já vêm ativos, e o fim de turno automático pode ser
+desligado nas Opções. Os detalhes estão no [`LEIAME.txt`](LEIAME.txt), e as mudanças de cada versão no
+[`CHANGELOG.md`](CHANGELOG.md).
+
+> **Uma versão só.** Até a v1.1.4 havia duas: a Nova Trácia e a Nova Trácia+. A partir da v1.2, a Nova Trácia+ é a Nova
+> Trácia, e só ela recebe atualizações. Os saves das duas continuam valendo.
 
 ## Como jogar
-1. Baixe o patch `.bps` da versão que quiser em **Releases**.
+1. Baixe o patch `.bps` da versão mais nova em [**Releases**](../../releases/latest).
 2. Arranje a ROM japonesa original, sem header: *Fire Emblem - Thracia 776 (Japan)*, 4 MB, CRC32 `FC519952`.
    Este repositório não distribui ROMs.
 3. Aplique o patch com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
 4. Jogue no Snes9x ou no OpenEmu. A ROM final tem 6 MB (ExLoROM). O Mesen 2 não abre essa ROM, e emuladores antigos
    podem não abrir.
 
-A tela-título mostra só os dois primeiros números da versão (v1.1): as versões de correção, como a 1.1.4, não
+A tela-título mostra só os dois primeiros números da versão (v1.2): as versões de correção, como uma 1.2.1, não
 mudam a tela.
 
-Os saves da beta 5.1 funcionam nas duas versões, e um mesmo save abre na Nova Trácia e na Nova Trácia+.
+Os saves da beta 5.1, da Nova Trácia e da antiga Nova Trácia+ continuam funcionando.
 
 ## Por que um fork
 A Nova Trácia parte da tradução da Famitino, e todo o crédito da tradução original é deles. Pegamos o texto da beta
@@ -56,4 +60,4 @@ A revisão **não é total**: o jogo ainda não foi zerado com a Nova Trácia. A
 - Project Exile (Cirosan), usado como referência.
 - Nomes de rotinas e variáveis: VoltEdge e a desmontagem FireEmblem5, de Zane Avernathy.
 - Roteiro literal do japonês: FireLizard (GameFAQs).
-- Nova Trácia e Nova Trácia+: Epion e Setor16.
+- Nova Trácia: Epion e Setor16.

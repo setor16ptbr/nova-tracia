@@ -1,5 +1,7 @@
 # Nova Trácia+ — histórico de versões
 
+> A Nova Trácia+ virou a versão única do projeto na [Nova Trácia v1.2](../CHANGELOG.md). Este histórico para na v1.1.3.
+
 Versão com qualidade de vida da Nova Trácia. Cada versão do mod acompanha a Nova Trácia do mesmo build; as
 mudanças de tradução estão no CHANGELOG da Nova Trácia.
 
