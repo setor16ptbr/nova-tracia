@@ -24,6 +24,16 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 continuam valendo nas versões seguintes, porque só mudam texto e gráficos.
 
+## v1.1.2
+
+### Correções
+- **Narração do capítulo 9**: a linha "de veraneio do general Aníbal, onde os remanescentes de Leonster" era larga
+  demais, saía da tela e sujava a frase seguinte. Agora quebra depois de "Aníbal,".
+- **Galzus solto como prisioneiro** (caps. 5 e 6): dois dos três usos da fala ainda mostravam o texto anterior à
+  revisão ("a mercê de alguém"). Agora todos dizem "à mercê do inimigo", como no japonês (敵に情けをかけられる).
+- **Falas com 4 linhas numa caixa de 3** (caps. 11, 14, 16A, 17B e 19): a primeira linha sumia antes de o jogador
+  apertar A. As cinco cabem em 3 linhas agora.
+
 ## v1.1.1
 
 ### Correções

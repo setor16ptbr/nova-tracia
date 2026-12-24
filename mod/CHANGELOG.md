@@ -3,6 +3,10 @@
 Versão com qualidade de vida da Nova Trácia. Cada versão do mod acompanha a Nova Trácia do mesmo build; as
 mudanças de tradução estão no CHANGELOG da Nova Trácia.
 
+## v1.1.1 (sobre a Nova Trácia v1.1.2)
+- As correções de texto da Nova Trácia v1.1.2: narração do cap. 9 que saía da tela, fala do Galzus solto (caps. 5 e 6)
+  e cinco falas que perdiam a primeira linha (caps. 11, 14, 16A, 17B e 19). Os recursos do mod não mudaram.
+
 ## v1.1 (sobre a Nova Trácia v1.1.1)
 - Tela-título: o nome do mod ficou centralizado entre as fitas; antes a perna esquerda do N ficava escondida.
 - LEIAME: o limite de chaves, Gazua, Água benta e Antídoto vale só para os modos do Automático; fora dele, os itens

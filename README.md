@@ -10,8 +10,8 @@ inglês.
 
 | Versão | O que é |
 |---|---|
-| **Nova Trácia** (v1.1.1) | Tradução fiel ao japonês, sem mudanças no jogo. Mudanças em [`CHANGELOG.md`](CHANGELOG.md). |
-| **Nova Trácia+** (v1.1) | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, avisos de arma quebrando e quebrada, condições escondidas na tela de objetivo, zona de perigo com cajados e ligada ao mover, aviso de fuga, balada de Yied), sem mudar a dificuldade. Os recursos já vêm ativos; só o fim de turno automático tem chave nas Opções. Mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
+| **Nova Trácia** (v1.1.2) | Tradução fiel ao japonês, sem mudanças no jogo. Mudanças em [`CHANGELOG.md`](CHANGELOG.md). |
+| **Nova Trácia+** (v1.1.1) | A mesma tradução com recursos de qualidade de vida (modo automático, fim de turno automático, avisos de arma quebrando e quebrada, condições escondidas na tela de objetivo, zona de perigo com cajados e ligada ao mover, aviso de fuga, balada de Yied), sem mudar a dificuldade. Os recursos já vêm ativos; só o fim de turno automático tem chave nas Opções. Mudanças em [`mod/CHANGELOG.md`](mod/CHANGELOG.md). |
 
 ## Como jogar
 1. Baixe o patch `.bps` da versão que quiser em **Releases**.
@@ -21,7 +21,7 @@ inglês.
 4. Jogue no Snes9x ou no OpenEmu. A ROM final tem 6 MB (ExLoROM). O Mesen 2 não abre essa ROM, e emuladores antigos
    podem não abrir.
 
-A tela-título mostra só os dois primeiros números da versão (v1.1): as versões de correção, como a 1.1.1, não
+A tela-título mostra só os dois primeiros números da versão (v1.1): as versões de correção, como a 1.1.2, não
 mudam a tela.
 
 Os saves da beta 5.1 funcionam nas duas versões, e um mesmo save abre na Nova Trácia e na Nova Trácia+.
