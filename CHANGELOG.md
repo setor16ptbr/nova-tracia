@@ -26,6 +26,13 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 e da antiga Nova Trácia+ continuam valendo nas versões seguintes.
 
+## v1.2.1
+
+### Mudanças
+- **Soldados do Xavier**: os oito soldados que acompanham o Xavier, no capítulo 18, agora se chamam "Leonster", como
+  os outros soldados genéricos de lá. No japonês os oito têm o mesmo nome (レンスター兵, "soldado de Leonster"); Marlon,
+  Frank, Charles, Carlos, Sean, Samuel, Andrew e Nicholas foram criados pelo patch em inglês. As conversas do capítulo não mudam.
+
 ## v1.2
 
 ### Uma versão só
