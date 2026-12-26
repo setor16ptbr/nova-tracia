@@ -1,4 +1,4 @@
-Fire Emblem: Thracia 776 — Nova Trácia (tradução PT-BR) v1.2.1
+Fire Emblem: Thracia 776 — Nova Trácia (tradução PT-BR) v1.2.2
 ==============================================================
 
 Nova Trácia é um fork da tradução PT-BR beta 5.1 da Famitino. Corrige os bugs conhecidos da beta, revisa o
@@ -14,8 +14,8 @@ jogada com eles. Guarde uma cópia do seu save antes de usar.
 COMO APLICAR
 1. Use a ROM japonesa original, sem header:
    Fire Emblem - Thracia 776 (Japan), 4 MB, CRC32 FC519952.
-2. Aplique o patch nova_tracia_v1.2.1.bps com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
-3. O resultado tem 6 MB e CRC32 2B138489. Testado no Snes9x.
+2. Aplique o patch nova_tracia_v1.2.2.bps com um aplicador de BPS (Flips, Floating IPS, Rom Patcher JS).
+3. O resultado tem 6 MB e CRC32 2D5EA99C. Testado no Snes9x.
    O Mesen 2 não mapeia ROMs ExLoROM de 6 MB e não serve para este patch.
 
 SAVES

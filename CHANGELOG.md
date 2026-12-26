@@ -16,7 +16,8 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - Um ancião fala do que o povo sofreu "nesses últimos treze anos"; não achamos esse número no original para
     conferir.
 - **Gráficos e interface**: a interface conhecida está toda em português. Pode ainda sobrar alguma palavra em inglês
-  num gráfico que não encontramos.
+  num gráfico que não encontramos. Os mapas da narração usam os letreiros do jogo original, e alguns nomes
+  de lugar aparecem neles com outra grafia (Meath, no mapa, é Meace no texto).
 - **Qualidade de vida**: a campanha inteira ainda não foi jogada com esses recursos. Os limites conhecidos estão no
   `LEIAME.txt`.
 - **Bugs da beta**: a troca de itens que às vezes ficava impossível na preparação não se repetiu nos testes, mas a
@@ -25,6 +26,37 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - Testado só em emulador: Snes9x atual e OpenEmu. Não foi testado em console real nem em flashcart.
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 e da antiga Nova Trácia+ continuam valendo nas versões seguintes.
+
+## v1.2.2
+
+### Correções
+- **Abertura do capítulo 5**: a conversa acabava antes da hora e pulava três falas, uma da Eyvel, uma do Raydrik e uma da
+  Nanna. O defeito vinha da v1.0. A cena agora vai até o fim.
+
+### Tradução: nova revisão contra o japonês
+- **229 falas corrigidas**, em 161 mensagens de todo o jogo. A maior parte mudava ou perdia o sentido do original, e 28
+  delas mudavam um fato da história. Alguns exemplos:
+  - cap. 12: a menina que devolve um objeto à Olwen não tem irmã mais velha; a irmã era invenção do patch em inglês;
+  - cap. 20: Diarmuid nunca tinha visto a Nanna, então não fala mais em "ver de novo";
+  - epílogo: volta a comparação entre a fama de Leif e a de Seliph, que tinha sumido.
+- O título do capítulo 11x agora é "As Seteiras da Morte".
+
+### Mudanças
+- **Nomes padronizados com os outros Fire Emblem do Setor 16.** Vale o nome do Fire Emblem Heroes em português; quando não
+  há, o da Fire Emblem Wiki.
+  - Personagens: Aníbal → Hannibal; Augusto → August; Dórias → Dryas; Dean → Deen (nas falas); Cairpre → Coirpre;
+    Gortach → Coulter; Roberto → Robert; Alba → Alva; Kane → Cain; Callion → Carrion; Schroff → Sleuf; Trude → Troude;
+    Tânia → Tanya; Homero → Homer; Macha → Machyua; Ralph → Ralf; Gomes → Gomez; Tinni → Tine; Júlia → Julia;
+    Claude → Claud.
+  - Inimigos e chefes: Eisenhau → Eisenau; Lemay → Rumei; Merloch → Merlock; Colho → Cullough; Liszt → List;
+    Baldach → Baldack; Codha → Codda; Nicolov → Nikalaf; Muller → Mueller; Gustav → Gustaf; Seimetz → Seimetol;
+    Zaun → Zaom; Faden → Farden; Bandole → Bandol; Tolman → Truman; Eichner → Eichmann; Seil → Zyle; Wolfe → Wolf.
+  - Lugares: Tahra → Tarrah; Úlster → Ulster; Meath → Meace; Mergen → Melgen.
+  - Exércitos: Gelbenritter → Gelbritter; Manos do Colho → Bando Cullough. A espada Bhárat virou Baráth.
+  - Itens: Espada maldita → Espada sombria ("Esp. sombria" no menu); Vouge → Voulge; Vulcão → Bolganone;
+    Grande Trovoada → Trovão terrível; Man. Fúria → Man. Ira; Man. Anular → Man. Nulidade; Man. Luna → Man. Lua.
+  - Habilidades: Fúria → Ira; Pavise → Pavês; Astra → Astro; Luna → Lua. O cajado continua Fúria, e o estado, Loucura.
+  - Classe: Cav. Lorde → Lorde Cav.
 
 ## v1.2.1
 
