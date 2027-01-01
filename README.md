@@ -5,7 +5,7 @@
 Por **Epion** e **Setor16**.
 
 **Nova Trácia** continua a tradução PT-BR **beta 5.1** da Famitino (Jadan, Chatterine Snuggles, Tsumi, Johannmikes,
-Miacis). Corrige os bugs da beta, revisa o roteiro inteiro contra o japonês e traduz os gráficos que ainda estavam em
+Miacis). Corrige bugs conhecidos da beta, revisa o roteiro inteiro contra o japonês e traduz os gráficos que ainda estavam em
 inglês.
 
 Traz também recursos de qualidade de vida dos jogos mais novos da série, sem mudar a dificuldade: modo automático, fim
@@ -33,7 +33,8 @@ Os saves da beta 5.1, da Nova Trácia e da antiga Nova Trácia+ continuam funcio
 ## Por que um fork
 A Nova Trácia parte da tradução da Famitino, e todo o crédito da tradução original é deles. Pegamos o texto da beta
 5.1 e o conferimos, mensagem por mensagem, contra o roteiro original em japonês. A beta veio do patch em inglês, que
-em vários pontos acrescenta ou muda falas. Quando o japonês diz outra coisa, ficamos com o japonês.
+em vários pontos acrescenta ou muda falas. Quando o japonês diz outra coisa, ficamos com o japonês,
+menos em algumas piadas de aldeões, mantidas de propósito.
 
 Por isso, muitas das nossas escolhas são diferentes das da equipe original. Elas não são correções de erros, e sim
 outro critério: o purismo, que é a nossa assinatura. Ficamos fiéis ao original e só adaptamos quando isso ajuda quem

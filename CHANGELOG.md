@@ -27,6 +27,24 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 e da antiga Nova Trácia+ continuam valendo nas versões seguintes.
 
+## v1.2.3
+
+### Correções
+- **Epílogo de quem morreu ou foi preso**: nos capítulos de título longo, o título saía numa linha só, por cima do retrato.
+  Agora sai em duas linhas. O defeito vinha do patch em inglês.
+- **Epílogos de Ilios, Miranda, Shiva e Mareeta**: o começo do texto aparecia com letras estragadas.
+- **Conversa de Sara e Leif (cap. 16B)**: uma fala do Leif saía por cima da outra.
+- **Falas que passavam da caixa**: a casa do Remédio (cap. 2), a casa do Jubel (cap. 3), Fred e Olwen (cap. 11x), Sleuf e o
+  sacerdote (cap. 15) e a fala de batalha do Zyle.
+- **Fim do capítulo 17A**: uma fala do August sumia antes de dar para ler.
+
+### Tradução
+- **82 trechos corrigidos** numa nova verificação: fatos que não batiam com o japonês, erros de português e personagens que
+  trocavam de tratamento no meio da conversa. Alguns exemplos:
+  - cap. 22: no fim da conversa com a Olwen, Reinhardt não a elogia mais; ele encerra o assunto, como no japonês;
+  - cap. 12x: quando Lifis pede para ficar de fora, August recusa em nome do príncipe.
+- **Dryas** chama Leif de "o senhor" no jogo inteiro. Antes alternava com "você", "tu" e "milorde".
+
 ## v1.2.2
 
 ### Correções
@@ -186,8 +204,8 @@ Principais correções:
 
 ### Correções de bugs
 - **Sprites que sumiam na tela de preparação.** Depois de abrir qualquer opção de Itens (Lista, Trocar, Arsenal,
-  Depósito), os bonecos das unidades sumiam da lista. A beta tinha movido uma variável do menu de itens para um endereço
-  que o jogo já usava para os sprites da lista.
+  Depósito), os bonecos das unidades sumiam da lista. A base em inglês da beta (Lil' Manster) tinha movido uma variável do menu
+  de itens para um endereço que o jogo já usava para os sprites da lista.
 - **Troca de itens que às vezes ficava impossível na preparação.** Mesma causa do item anterior (provável; o bug não se
   repetiu nos testes).
 - **Caixas de descrição de itens no Depósito e na Troca.** A moldura fechava antes do texto, e a descrição apagava a
