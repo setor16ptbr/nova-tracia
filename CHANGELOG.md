@@ -27,6 +27,21 @@ mas com certeza ainda há erros que não achamos. Se encontrar algo, mande um pr
   - A ROM tem 6 MB (ExLoROM): emuladores antigos ou simplificados podem não abrir.
   - Saves da v1.0 e da antiga Nova Trácia+ continuam valendo nas versões seguintes.
 
+## v1.2.4
+
+193 trocas em 119 mensagens, para o texto seguir uma regra só. Nenhuma muda a história.
+
+### Tradução
+- **"Tu" e "você"**: personagens que usam "você" às vezes escorregavam para "tu" no meio da conversa, como a Ishtar, o
+  Reinhardt, o Galzus e o Saias. Esses trechos foram acertados, e Reinhardt chama o general Baráth de "o senhor". Quem fala
+  em "tu", como o August, continua assim.
+- **Cargos**: em minúscula quando se fala de alguém ("o general", "a princesa") e em maiúscula quando se chama a pessoa
+  ("Sim, General!") ou antes do nome ("General Hannibal").
+- **Lugares, casas nobres e ordens** em maiúscula: Castelo de Leonster, Casa de Friege, Floresta de Millefeuille, Rio
+  Trácia, Cavaleiros de Ulster. "Cruzado" também.
+- **"Lorde"** vem sem artigo: "Lorde Leif", e não "o Lorde Leif".
+- **Epílogo do Asbel**: a cidade natal dele é Frest, como no japonês. Antes saía "Hrest".
+
 ## v1.2.3
 
 ### Correções
